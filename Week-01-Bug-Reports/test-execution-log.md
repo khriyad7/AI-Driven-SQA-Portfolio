@@ -105,15 +105,7 @@ for both test scenarios.
 
 ---
 
-## Test EX-004: Forgot Password
 
-**Test Scenarios:**
-1. Submit without entering an email.
-2. Submit with an invalid email.
-
-**Actual Result:**
-Both scenarios displayed:
-"Your e-mail's been sent!"
 
 **Status:** Further Verification Required
 
