@@ -48,9 +48,76 @@ Option 1 and Option 2 were selected successfully.
 **Conclusion:**
 The dropdown functionality worked as expected.
 
+---
+
+## Test EX-003: Add/Remove Elements
+
+**Website:** https://the-internet.herokuapp.com/add_remove_elements/
+
+**Test Objective:** Verify that elements can be added and removed.
+
+**Test Steps:**
+1. Open the Add/Remove Elements page.
+2. Click Add Element.
+3. Verify that a Delete button appears.
+4. Click Add Element again.
+5. Verify that two Delete buttons appear.
+6. Click one Delete button.
+7. Verify that one Delete button remains.
+
+**Expected Result:**
+Elements should be added and removed correctly.
+
+**Actual Result:**
+The Add and Delete operations worked successfully.
+
 **Status:** PASS
 
 **Bug Found:** No
+
+**Conclusion:**
+The Add/Remove Elements functionality worked as expected.
+
+
+**Status:** PASS
+
+**Bug Found:** No
+
+## Test EX-004: Forgot Password
+
+**Website:** https://the-internet.herokuapp.com/forgot_password
+
+**Test Scenarios:**
+1. Submit without entering an email.
+2. Submit with an invalid email address.
+
+**Actual Result:**
+Both scenarios displayed:
+"Your e-mail's been sent!"
+
+**Status:** Observed — Further Verification Required
+
+**Bug Found:** Not confirmed.
+
+**Conclusion:**
+The application displayed the same confirmation message
+for both test scenarios.
+
+---
+
+## Test EX-004: Forgot Password
+
+**Test Scenarios:**
+1. Submit without entering an email.
+2. Submit with an invalid email.
+
+**Actual Result:**
+Both scenarios displayed:
+"Your e-mail's been sent!"
+
+**Status:** Further Verification Required
+
+**Bug Found:** Not confirmed.
 
 **Conclusion:**
 The checkbox functionality worked as expected.
