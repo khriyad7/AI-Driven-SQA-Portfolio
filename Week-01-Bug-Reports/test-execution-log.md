@@ -106,6 +106,34 @@ for both test scenarios.
 ---
 
 
+---
+
+## Test EX-005: Login with Invalid Password
+
+**Website:** https://the-internet.herokuapp.com/login
+
+**Test Objective:** Verify that login fails with an incorrect password.
+
+**Test Steps:**
+1. Open the Login page.
+2. Enter username: tomsmith
+3. Enter an incorrect password.
+4. Click Login.
+
+**Expected Result:**
+The application should reject the login and display an error message.
+
+**Actual Result:**
+The application displayed:
+"Your password is invalid!"
+
+**Status:** PASS
+
+**Bug Found:** No
+
+**Conclusion:**
+The application correctly rejected the invalid password.
+
 
 **Status:** Further Verification Required
 
